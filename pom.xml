@@ -677,6 +677,7 @@
                 <phase>pre-integration-test</phase>
 
                 <configuration>
+                  <startTimeout>120000</startTimeout>
                   <workingDir>${project.build.directory}</workingDir>
                   <environment>
                     <WEBGOAT_SSLENABLED>${webgoat.sslenabled}</WEBGOAT_SSLENABLED>
